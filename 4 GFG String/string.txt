@@ -1,0 +1,3 @@
+string :- store word and text, ye numbers or other
+information store kar skta h
+
